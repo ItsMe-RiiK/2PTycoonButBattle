@@ -1,10 +1,9 @@
-\## just want to share the code
+## just want to share the code
 
 
 
-\### Here's my games link on roblox
+### Here's my games link on roblox
 
 
 
-\#### https://www.roblox.com/games/84375743061491/2-Player-Tycoon-But-Battle
-
+#### https://www.roblox.com/games/84375743061491/2-Player-Tycoon-But-Battle
